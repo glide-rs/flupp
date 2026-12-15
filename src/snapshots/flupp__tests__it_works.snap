@@ -17,7 +17,7 @@ Ok(
                 title: "Segelflug",
                 license_settings: LicenseSettings {
                     bf_starts: 0,
-                    bf_time: Duration {
+                    bf_time: SignedDuration {
                         seconds: 0,
                         nanoseconds: 0,
                     },
@@ -138,7 +138,7 @@ Ok(
                         start_type: "W",
                         start_time: 11:40:00.0,
                         landing_time: 11:43:00.0,
-                        flight_time: Duration {
+                        flight_time: SignedDuration {
                             seconds: 180,
                             nanoseconds: 0,
                         },
@@ -167,7 +167,7 @@ Ok(
                         start_type: "W",
                         start_time: 12:15:00.0,
                         landing_time: 12:18:00.0,
-                        flight_time: Duration {
+                        flight_time: SignedDuration {
                             seconds: 180,
                             nanoseconds: 0,
                         },
@@ -196,7 +196,7 @@ Ok(
                         start_type: "F",
                         start_time: 10:25:00.0,
                         landing_time: 15:11:00.0,
-                        flight_time: Duration {
+                        flight_time: SignedDuration {
                             seconds: 17160,
                             nanoseconds: 0,
                         },
@@ -225,7 +225,7 @@ Ok(
                         start_type: "F",
                         start_time: 10:40:00.0,
                         landing_time: 16:03:00.0,
-                        flight_time: Duration {
+                        flight_time: SignedDuration {
                             seconds: 19380,
                             nanoseconds: 0,
                         },
@@ -254,7 +254,7 @@ Ok(
                         start_type: "F",
                         start_time: 13:00:00.0,
                         landing_time: 13:21:00.0,
-                        flight_time: Duration {
+                        flight_time: SignedDuration {
                             seconds: 1260,
                             nanoseconds: 0,
                         },
@@ -283,7 +283,7 @@ Ok(
                         start_type: "W",
                         start_time: 14:14:00.0,
                         landing_time: 14:18:00.0,
-                        flight_time: Duration {
+                        flight_time: SignedDuration {
                             seconds: 240,
                             nanoseconds: 0,
                         },
@@ -305,7 +305,7 @@ Ok(
                 title: "Motorsegler",
                 license_settings: LicenseSettings {
                     bf_starts: 0,
-                    bf_time: Duration {
+                    bf_time: SignedDuration {
                         seconds: 0,
                         nanoseconds: 0,
                     },
@@ -383,7 +383,7 @@ Ok(
                         start_type: "",
                         start_time: 15:52:00.0,
                         landing_time: 16:17:00.0,
-                        flight_time: Duration {
+                        flight_time: SignedDuration {
                             seconds: 1500,
                             nanoseconds: 0,
                         },
@@ -412,7 +412,7 @@ Ok(
                         start_type: "",
                         start_time: 16:50:00.0,
                         landing_time: 17:07:00.0,
-                        flight_time: Duration {
+                        flight_time: SignedDuration {
                             seconds: 1020,
                             nanoseconds: 0,
                         },
@@ -441,7 +441,7 @@ Ok(
                         start_type: "",
                         start_time: 12:56:00.0,
                         landing_time: 13:19:00.0,
-                        flight_time: Duration {
+                        flight_time: SignedDuration {
                             seconds: 1380,
                             nanoseconds: 0,
                         },
@@ -471,7 +471,7 @@ Ok(
                         start_type: "",
                         start_time: 15:26:00.0,
                         landing_time: 15:46:00.0,
-                        flight_time: Duration {
+                        flight_time: SignedDuration {
                             seconds: 1200,
                             nanoseconds: 0,
                         },
